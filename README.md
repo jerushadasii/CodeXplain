@@ -1,10 +1,12 @@
-# CodeXplain 
+# CodeXplain
 
-### An Offline Code Learning Tool
+### An Interactive Code Learning Platform
+
+**Live Demo:** https://codexplain-ri1y.onrender.com
 
 CodeXplain is a beginner-friendly code learning platform that helps students understand programming through explanations, visualizations, and interactive learning.
 
-##  Features
+## Features
 
 - Syntax Highlighting
 - Line Numbers
@@ -16,7 +18,7 @@ CodeXplain is a beginner-friendly code learning platform that helps students und
 - Dark and Light Themes
 - PDF Download
 
-##  Technology Stack
+## Technology Stack
 
 - Python
 - Flask
@@ -24,16 +26,24 @@ CodeXplain is a beginner-friendly code learning platform that helps students und
 - CSS
 - JavaScript
 
-##  Project Objective
+## Project Objective
 
 The objective of CodeXplain is to make programming easier for beginners by presenting code concepts in a simple, structured, and visual way.
 
-##  How It Works
+## How It Works
 
-CodeXplain runs locally using Flask. It uses predefined rules and logic to generate code explanations. It does not require an external AI API.
+CodeXplain uses predefined rules and logic to generate code explanations. It does not require an external AI API.
 
-##  Project Status
+## Project Status
 
-Completed and tested locally.
+Completed, deployed, and tested.
 
 Developed as a BCA Data Science portfolio project.
+
+## Live Application
+
+https://codexplain-ri1y.onrender.com
+
+## GitHub Repository
+
+https://github.com/jerushadasii/CodeXplain
